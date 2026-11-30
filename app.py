@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Welcome to my first Azure PaaS application!"
+    return "yaatik esahha si sameh"
 
 @app.route("/student")
 def student():
